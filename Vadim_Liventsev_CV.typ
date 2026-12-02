@@ -420,8 +420,6 @@
 #v(distance.lg)
 #line(length: 100%, stroke: .55mm + ink)
 #v(distance.xl)
-#text(size: 8.65pt, fill: muted)[Reference numbers match linked items throughout the CV. Additional profile links are included below; every destination remains clickable in the PDF.]
-#v(distance.xl)
 
 #{
   set text(size: 8.3pt)
